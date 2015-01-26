@@ -7,3 +7,9 @@
 * sudo apt-get upgrade
 
 
+Ahora comenzaremos a instalar LAM
+
+1.instalaremos apache (comprobaremos que esta bien intalado poniendo nuestra direcion ip en el navegador)
+* sudo apt-get install apache2
+
+
