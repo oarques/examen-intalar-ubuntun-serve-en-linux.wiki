@@ -14,6 +14,13 @@
 1.***instalaremos apache*** (comprobaremos que esta bien instalado poniendo nuestra direcion ip en el navegador)
 * sudo apt-get install apache2
 
+2.***Instalaremos mysql y sus paquetes para una buena configuracion***
+* sudo apt-get install mysql-server libapache2-mod-auth-mysql php5-mysql
+
+3.***instalar php***
+* sudo apt-get install php5 libapache2-mod-php5 php5-mcrypt
+
+
 
 
 
