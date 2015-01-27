@@ -20,6 +20,11 @@
 3.***instalar php***
 * sudo apt-get install php5 libapache2-mod-php5 php5-mcrypt
 
+**Crear directorio para conprobar que funciona php
+* sudo nano index.php /var/www/html
+
+**instalar putty en nuetro ordenador**
+* que lo descargaremos del siguiente ennlace [donwloadPutyy](http://the.earth.li/~sgtatham/putty/latest/x86/putty.exe)
 
 
 
