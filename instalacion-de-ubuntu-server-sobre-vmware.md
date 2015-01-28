@@ -1,4 +1,4 @@
-### los comandos linux necesarios para la instalacion son:
+### Los comandos linux necesarios para la instalacion son:
 
 1.***Actualizar nuestros repositorios*** ( esta operacion se debe hacer de vez en cuando, sobre todo cuando añadimos algun nuevo repositorio a nuetra lista que podremos ver en; /etc/apt/sources/list ).
 * sudo apt-get update
