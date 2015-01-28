@@ -29,6 +29,15 @@
 **instalar filezila en nuestro ordenador**
 * que los descargaremos del siguiente enlace [downloadfilezila](https://filezilla-project.org/download.php?type=client)
 
+***instalar servicio ftp en ubunntu server***
+* sudo apt-get install vsftpd
+* sudo cp /etc/vsftpd.conf /etc/vsftpd.old ( copida de serguridad del archivo de conf x si tocamos algo que lo podamos recuperar)
+
+Editar /etc/vsftpd.conf y cambiar las siguientes lineas:
+
+* sudo nano vsftpd.conf ( dentro de /etc )
+
+
 
 
 
