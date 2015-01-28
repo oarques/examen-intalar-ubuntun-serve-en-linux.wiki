@@ -42,3 +42,23 @@ Editar /etc/vsftpd.conf y cambiar las siguientes lineas:
 
 
 
+
+
+**Instalar phpMyAdmin**
+
+***Instalaremos phpMyAdmin en ubuntu server***
+* sudo apt-get install phpMyAdmin
+
+Descargar la ultima version de [phpMyAdmin](http://www.phpmyadmin.net/home_page/index.php)
+
+Crearemos una carpeta desde filezila en nuestro usuario home/usuario/phpmyadmin y  y copiaremos desde filezila la carpeta que anteriormente nos hemos descargado en nuestro escritorio de phpmyadmin
+
+Ahora copiremos desde ubuntu la carpeta phpMyAdmin para verlo en en navegador
+* sudo cp -r phpMyAdmin/ /var/www/html 
+
+Y en el navegador pondremos nuestra ip/phpMyadmin
+
+
+
+
+
